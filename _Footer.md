@@ -1,1 +1,1 @@
-Contract Address: 8i51XNNpGaKaj4G4nDmQh95v4FKAxw8mhtaRoKd9tE8
+$TETSUO Contract Address: 8i51XNNpGaKaj4G4nDmQh95v4FKAxw8mhtaRoKd9tE8
